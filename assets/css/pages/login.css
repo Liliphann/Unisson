@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "Bebas Neue";
+  src: url(../fonts/BebasNeue-Regular.ttf) format("truetype");
+}
+
+@font-face {
+  font-family: "DMSans";
+  src: url(../fonts/DMSans-Regular.ttf) format("truetype");
+}
+
+main {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h2 {
+  font-family: "Bebas Neue";
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+label {
+  color: #241c15;
+}
+
+input {
+  width: 500px;
+  border: 1px solid #241c15;
+  border-radius: 5px;
+}
+
+span {
+  color: #9e2b25;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.submit-button {
+  margin: 10px;
+  width: 120px;
+  border: 2px solid #241c15;
+  border-radius: 5px;
+  color: #241c15;
+  background: #d2ae6d;
+}
+
+.submit-button:hover {
+  background: #efe6d2;
+}
+
+#login {
+  display: flex;
+  max-width: 1200px;
+  flex-direction: column;
+  align-items: center;
+}
+
+#sign-in {
+  display: flex;
+  max-width: 1200px;
+  flex-direction: column;
+  align-items: center;
+}
