@@ -7,3 +7,47 @@
   font-family: "DMSans";
   src: url(../fonts/DMSans-Regular.ttf) format("truetype");
 }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "DMSans";
+}
+
+a {
+  text-decoration: none;
+  color: #000;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+  background: #eeeeee;
+  align-items: center;
+  position: sticky;
+  top: 0;
+}
+
+header img {
+  width: 150px;
+}
+
+#header-icons {
+  display: flex;
+  gap: 15px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 15px;
+  background: #eeeeee;
+  align-items: center;
+}
+
+#media {
+  display: flex;
+  gap: 15px;
+}
