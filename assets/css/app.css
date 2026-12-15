@@ -24,10 +24,6 @@
   color: var(--dark-color);
 }
 
-a {
-  text-decoration: none;
-}
-
 header {
   display: grid;
   grid: 1fr / 1fr auto 1fr;
@@ -37,21 +33,41 @@ header {
   margin-top: 0;
   margin-bottom: 20px;
 }
+
+a {
+  text-decoration: none;
+}
+
+h2 {
+  font-family: "Bebas Neue";
+  font-size: 1.5rem;
+  color: var(--main-color);
+}
+
+h3 {
+  font-family: "Bebas Neue";
+  font-size: 1.2rem;
+  color: var(--main-color);
+}
+
 #site-header {
   position: sticky;
   top: 0;
   z-index: 10;
   min-height: 60px;
 }
+
 #header-logo {
   display: block;
   width: 120px;
   height: 40px;
 }
+
 #header-filter {
   justify-self: start;
   padding: 10px 15px;
 }
+
 #header-icons {
   display: flex;
   justify-self: end;
@@ -64,6 +80,7 @@ header i {
   font-size: 0.8rem;
   color: var(--light-color);
 }
+
 #header-icons i {
   font-size: 0.8rem;
   margin: 10px;
@@ -87,10 +104,6 @@ footer {
   display: flex;
   flex-direction: column;
   align-items: center;
-}
-footer h3 {
-  font-family: "Bebas Neue";
-  color: var(--main-color);
 }
 
 footer li {
@@ -147,8 +160,8 @@ footer i {
 
 #footer-links {
   display: flex;
-  gap: 40px;
-  margin: 0 20px;
+  justify-content: center;
+  gap: 60px;
 }
 
 #footer-links a {

@@ -25,18 +25,9 @@ nav,
   margin-bottom: 50px;
 }
 
-h2 {
-  font-family: "Bebas Neue";
-  font-size: 1.5rem;
-  color: var(--main-color);
-  margin-bottom: 10px;
-}
-
-h3 {
-  font-family: "Bebas Neue";
-  font-size: 1.2rem;
+section h3 {
   color: var(--dark-color);
-  margin-bottom: 5px;
+  margin-bottom: 10px;
 }
 
 p,
