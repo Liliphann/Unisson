@@ -1,3 +1,20 @@
+@font-face {
+  font-family: "Bebas Neue";
+  src: url(../../fonts/BebasNeue-Regular.ttf) format("truetype");
+}
+
+@font-face {
+  font-family: "DMSans";
+  src: url(../../fonts/DMSans-Regular.ttf) format("truetype");
+}
+
+:root {
+  --main-color: #d2ae6d;
+  --dark-color: #241c15;
+  --light-color: #efe6d2;
+  --red-color: #9e2b25;
+}
+
 header {
   display: grid;
   grid: 1fr / 1fr auto 1fr;

@@ -1,17 +1,18 @@
+@font-face {
+  font-family: "Bebas Neue";
+  src: url(../../fonts/BebasNeue-Regular.ttf) format("truetype");
+}
+
+@font-face {
+  font-family: "DMSans";
+  src: url(../../fonts/DMSans-Regular.ttf) format("truetype");
+}
+
 :root {
   --main-color: #d2ae6d;
   --dark-color: #241c15;
   --light-color: #efe6d2;
   --red-color: #9e2b25;
-}
-@font-face {
-  font-family: "Bebas Neue";
-  src: url(../fonts/BebasNeue-Regular.ttf) format("truetype");
-}
-
-@font-face {
-  font-family: "DMSans";
-  src: url(../fonts/DMSans-Regular.ttf) format("truetype");
 }
 
 * {
@@ -33,7 +34,6 @@ body {
   display: flex;
   flex-direction: column;
 }
-/* commentaire de test pour le git */
 
 main {
   flex: 1;
