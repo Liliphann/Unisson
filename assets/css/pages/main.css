@@ -25,7 +25,7 @@
 
 #nav {
   position: relative;
-  background: var(--nav-bg);
+  background: var(--dark-color);
 }
 #nav-bar {
   display: grid;
