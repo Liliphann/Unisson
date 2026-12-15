@@ -7,7 +7,15 @@
   font-family: "DMSans";
   src: url(../fonts/DMSans-Regular.ttf) format("truetype");
 }
-
+header {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+#logo-login {
+  width: 300px;
+  height: 300px;
+}
 main {
   padding: 15px;
   display: flex;
