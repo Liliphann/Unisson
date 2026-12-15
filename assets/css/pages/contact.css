@@ -14,3 +14,42 @@
   --light-color: #efe6d2;
   --red-color: #9e2b25;
 }
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "DMSans";
+  font-size: 24px;
+  color: var(--dark-color);
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  padding: 3px;
+  background: var(--dark-color);
+  position: sticky;
+  top: 0;
+
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+#header-logo {
+  width: 150px;
+  height: 50px;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
