@@ -50,16 +50,25 @@
       </div>
       <form action="">
         <div id="name">
-          <input type="text" placeholder="Prénom" required />
-          <input type="text" placeholder="Nom" required />
+          <div class="field">
+            <input type="text" id="firstname" placeholder=" " required />
+            <label for="firstname">Prénom</label>
+          </div>
+          <div class="field">
+            <input type="text" id="lastname" placeholder=" " required />
+            <label for="lastname">Nom</label>
+          </div>
         </div>
-        <input
-          type="tel"
-          id="phone"
-          placeholder="Numéro de téléphone"
-          required
-        />
-        <textarea placeholder="Comentaire" required></textarea>
+
+        <div class="field">
+          <input type="tel" id="phone" placeholder=" " required />
+          <label for="phone">Numéro de téléphone</label>
+        </div>
+
+        <div class="field">
+          <textarea id="comment" placeholder=" " required></textarea>
+          <label for="comment">Commentaire</label>
+        </div>
       </form>
     </main>
     <footer>

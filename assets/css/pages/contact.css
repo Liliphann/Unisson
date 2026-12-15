@@ -85,19 +85,45 @@ form {
   gap: 10px;
 }
 
-#name input {
+textarea {
+  resize: none;
+  padding: 10px;
+  font-size: 0.8rem;
+}
+
+.field {
+  position: relative;
+}
+
+#name .field {
   flex: 1;
 }
 
-input {
-  padding: 10px;
-  border: 1px solid var(--dark-color);
-  font-size: 0.8rem;
+.field input,
+.field textarea {
+  display: block;
+  width: 100%;
+  padding: 1.4rem 10px 0.4rem;
 }
 
-textarea {
-  padding: 10px;
-  border: 1px solid var(--dark-color);
+.field textarea {
+  min-height: 160px;
+}
+
+.field label {
+  position: absolute;
+  top: 10px;
+  left: 10px;
   font-size: 0.8rem;
-  resize: none;
+  pointer-events: none;
+  transition: all 0.2s ease;
+}
+
+.field input:focus + label,
+.field input:not(:placeholder-shown) + label,
+.field textarea:focus + label,
+.field textarea:not(:placeholder-shown) + label {
+  top: 4px;
+  font-size: 0.5rem;
+  color: var(--main-color);
 }
