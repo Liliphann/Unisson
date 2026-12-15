@@ -54,6 +54,8 @@ body {
 
 main {
   flex: 1;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 footer {
   display: grid;
@@ -62,6 +64,11 @@ footer {
   background: var(--light-color);
   align-items: center;
   border-top: 1px solid var(--main-color);
+}
+
+footer a {
+  color: var(--dark-color);
+  font-size: 0.5rem;
 }
 
 #footer-link {
