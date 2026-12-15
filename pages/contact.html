@@ -18,18 +18,11 @@
   </head>
   <body>
     <header>
-      <div>
-        <a href="">
-          <i class="fa-sharp fa-solid fa-bars"></i>
-        </a>
-      </div>
+      <div></div>
       <a href="main.html">
         <img src="../assets/img/logo/unisson-nom.svg" alt="Logo Unisson" />
       </a>
       <div id="header-icons">
-        <a href="">
-          <i class="fa-solid fa-magnifying-glass"></i>
-        </a>
         <a href="login.html">
           <i class="fa-regular fa-user"></i>
         </a>
@@ -38,13 +31,52 @@
         </a>
       </div>
     </header>
-    <main></main>
+    <main>
+      <div id="infos">
+        <h2>Contactez-nous</h2>
+        <p>Une question ?</p>
+        <p>Vous pouvez aussi utiliser le formulaire de contact ci-dessous.</p>
+        <p><strong>Inportant :</strong></p>
+        <ul>
+          <li>
+            Pour une question sur votre commande, indiquez
+            <strong
+              >votre numéro de commande, l’adresse e-mail utilisée lors de
+              l’achat</strong
+            >
+            et une courte description de votre demande. Pour une question de
+            livraison, précisez <strong>le pays de destination</strong>. Si le
+            colis est bloqué ou indiqué comme livré alors que vous ne l’avez pas
+            reçu, ajoutez le <strong>numéro de suivi</strong> figurant dans
+            votre e-mail d’expédition.
+          </li>
+          <li>
+            Si vous nous avez contacté mais n'avez pas reçu de réponse, pensez à
+            vérifier vos <strong>indésirables/spams</strong>, au cas où nos
+            e-mails y atterrissent.
+          </li>
+        </ul>
+      </div>
+      <form action="">
+        <div class="container">
+          <input type="text" placeholder="Prénom" required />
+          <input type="text" placeholder="Nom" required />
+        </div>
+        <input
+          type="tel"
+          id="phone"
+          placeholder="Numéro de téléphone"
+          required
+        />
+        <textarea placeholder="Comentaire" required></textarea>
+      </form>
+    </main>
     <footer>
       <div id="footer-link">
         <small>© 2026 Unisson</small>
         <a href="privacy_policy.html">Politique de confidentialité</a>
-        <a href="contact.html">Contactez-nous</a>
       </div>
+      <a href="contact.html" id="contact">Contactez-nous</a>
       <div id="media">
         <a href="" id="instagram">
           <i class="fa-brands fa-instagram"></i>
