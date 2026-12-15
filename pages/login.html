@@ -17,11 +17,25 @@
   </head>
   <body>
     <header>
-      <img
-        id="logo-login"
-        src="../assets/img/logo/unisson-horizontal.svg"
-        alt="Logo Unisson"
-      />
+      <div>
+        <a href="">
+          <i class="fa-sharp fa-solid fa-bars"></i>
+        </a>
+      </div>
+      <a href="main.html">
+        <img src="../assets/img/logo/unisson-nom.svg" alt="Logo Unisson" />
+      </a>
+      <div id="header-icons">
+        <a href="">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </a>
+        <a href="login.html">
+          <i class="fa-regular fa-user"></i>
+        </a>
+        <a href="cart.html">
+          <i class="fa-solid fa-cart-shopping"></i>
+        </a>
+      </div>
     </header>
     <main>
       <h2>Connexion</h2>
@@ -32,7 +46,7 @@
         </div>
         <div class="container">
           <label for="login-password">Mot de passe <span>*</span></label>
-          <input type="login-password" required />
+          <input type="password" id="login-password" required />
         </div>
         <input type="submit" value="Continuer" class="submit-button" />
       </form>
@@ -63,8 +77,8 @@
       <div id="footer-link">
         <small>© 2026 Unisson</small>
         <a href="privacy_policy.html">Politique de confidentialité</a>
-        <a href="contact.html">Contactez-nous</a>
       </div>
+      <a href="contact.html" id="contact">Contactez-nous</a>
       <div id="media">
         <a href="" id="instagram">
           <i class="fa-brands fa-instagram"></i>
