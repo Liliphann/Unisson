@@ -26,7 +26,6 @@
 
 a {
   text-decoration: none;
-  font-size: 0.5rem;
 }
 
 header {
@@ -83,36 +82,80 @@ main {
   max-width: 1200px;
   margin: 0 auto;
 }
+
 footer {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  padding: 10px 15px;
-  background: var(--light-color);
-  align-items: center;
-  border-top: 1px solid var(--main-color);
-}
-
-footer a {
-  color: var(--dark-color);
-  font-size: 0.5rem;
-}
-
-#footer-link {
   display: flex;
-  gap: 14px;
+  flex-direction: column;
   align-items: center;
 }
-
-small {
-  font-size: 0.5rem;
+footer h3 {
+  font-family: "Bebas Neue";
+  color: var(--main-color);
 }
-#footer-link a,
-#contact {
+
+footer li {
+  list-style: none;
+  margin: 0;
+}
+
+footer i {
+  font-size: 1.5rem;
+  color: var(--dark-color);
+}
+
+#footer-container-top {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: 100%;
+  padding: 20px 150px;
+  margin: auto;
+  background-color: var(--light-color);
+}
+
+#footer-container-top div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+#footer-container-top p {
+  font-size: 0.8rem;
+  color: var(--dark-color);
+}
+
+#footer-container-bottom {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  width: 100%;
+  margin: auto;
+  gap: 20px;
+  padding: 20px;
+  background-color: var(--dark-color);
+}
+
+#footer-container-bottom p,
+#footer-container-bottom a {
+  font-size: 0.8rem;
+  color: var(--light-color);
+}
+
+#cookies-settings {
+  display: flex;
+  align-items: end;
+}
+
+#footer-links {
+  display: flex;
+  gap: 40px;
+  margin: 0 20px;
+}
+
+#footer-links a {
   position: relative;
 }
 
-#footer-link a::after,
-#contact::after {
+#footer-links a::after {
   content: "";
   position: absolute;
   left: 0;
@@ -125,19 +168,58 @@ small {
   transition: transform 0.3s ease;
 }
 
-#footer-link a:hover::after,
-#footer-link a:focus-visible::after,
-#contact:hover::after,
-#contact:focus-visible::after {
+#footer-links a:hover::after,
+#footer-links a:focus-visible::after {
   transform: scaleX(1);
 }
 
-#media {
-  justify-self: flex-end;
+#email-form {
   display: flex;
-  gap: 14px;
+  width: 100%;
+  border-bottom: 3px solid var(--light-color);
 }
 
-footer i {
-  font-size: 0.5rem;
+#email-form:focus-within {
+  border-bottom: 3px solid var(--main-color);
+  transition: border-color 0.3s ease;
+}
+
+#email-form input {
+  flex: 1;
+  background-color: var(--dark-color);
+  color: var(--light-color);
+  border: none;
+}
+
+#email-form input::placeholder {
+  color: var(--light-color);
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+#email-form input:focus {
+  outline: none;
+}
+
+#email-form button {
+  padding: 10px;
+  background-color: var(--dark-color);
+  border: none;
+  cursor: pointer;
+}
+
+#email-form button i:hover {
+  color: var(--main-color);
+  transition: color 0.3s ease;
+}
+
+#email-form button i {
+  color: var(--light-color);
+  opacity: 0.7;
+}
+
+#newsletter {
+  display: flex;
+  flex-direction: column;
+  max-width: 450px;
+  width: 100%;
 }
