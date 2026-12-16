@@ -7,6 +7,19 @@ main h2 {
   margin-bottom: 1rem;
 }
 
+main strong {
+  font-size: 0.875rem;
+}
+
+main ul {
+  margin-left: 40px;
+  line-height: 1.25rem;
+}
+
+strong {
+  margin-bottom: 5px;
+}
+
 main h3 {
   margin-bottom: 1rem;
   color: var(--dark-color);
