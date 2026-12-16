@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../assets/css/app.css" />
+    <link rel="stylesheet" href="../assets/css/pages/footer-pages.css" />
+    <link rel="stylesheet" href="../assets/css/pages/tracking.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <title>Panier</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="../assets/img/logo/unisson-dore.svg"
+    />
+  </head>
+  <body>
+    <div id="site-header"></div>
+    <main>
+      <h2>Suivre votre commande</h2>
+      <div id="form">
+        <form action="">
+          <div class="container">
+            <label for="order-number">Numéro de commande</label>
+            <input type="text" id="order-number" required />
+          </div>
+          <div class="container">
+            <label for="email-tel">Adresse e-mail ou numéro de téléphone</label>
+            <input type="text" id="email-tel" required />
+          </div>
+          <button type="submit">Suivre</button>
+        </form>
+        <section id="separation">
+          <div class="separating-border"></div>
+          <h3>Ou</h3>
+          <div class="separating-border"></div>
+        </section>
+        <form action="">
+          <div class="container">
+            <label for="follow-number">Numéro de suivi</label>
+            <input type="text" id="follow-number" required />
+          </div>
+          <button type="submit">Suivre</button>
+        </form>
+      </div>
+    </main>
+    <div id="site-footer"></div>
+    <script src="../assets/js/layout.js"></script>
+  </body>
+</html>
