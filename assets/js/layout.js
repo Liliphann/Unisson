@@ -15,14 +15,43 @@ document.addEventListener("click", (e) => {
   const dialog = document.getElementById("login-dialog");
   if (!dialog) return;
 
-  if (e.target.closest("#open-login-modal")) {
+  if (e.target.closest("#open-login-dialog")) {
     afficherVue("login");
     dialog.showModal();
   }
-  if (e.target.closest("#close-login-modal")) {
+  if (e.target.closest("#close-login-dialog")) {
     dialog.close();
   }
   if (e.target.closest("#show-register")) {
     afficherVue("register");
+  }
+  if (e.target.closest("#show-login")) {
+    afficherVue("login");
+  }
+  if (e.target === dialog) {
+    dialog.close();
+  }
+});
+
+document.addEventListener("submit", (e) => {
+  if (e.target.id === "login-form") {
+    e.preventDefault();
+  }
+  if (e.target.id === "register-form") {
+    e.preventDefault();
+
+    const password = document.getElementById("register-password");
+    const confirm = document.getElementById("register-password-confirm");
+    if (password.value !== confirm.value) {
+      confirm.setCustomValidity("Les mots de passe ne correspondent pas.");
+      confirm.reportValidity();
+      return;
+    }
+  }
+});
+
+document.addEventListener("input", (e) => {
+  if (e.target.id === "register-password-confirm") {
+    e.target.setCustomValidity("");
   }
 });
