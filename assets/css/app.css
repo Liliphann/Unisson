@@ -391,6 +391,27 @@ footer i {
   align-items: end;
 }
 
+#cookies-settings-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--dark-color);
+  border: 2px solid var(--main-color);
+  border-radius: 999px;
+  padding: 4px;
+  width: 50px;
+  height: 50px;
+}
+
+#cookies-settings-icon:hover {
+  transform: scale(1.1);
+  transition: transform 0.4s;
+}
+
+#cookies-settings-icon i {
+  color: var(--main-color);
+}
+
 #footer-links {
   display: flex;
   justify-content: center;
