@@ -133,6 +133,11 @@
   color: var(--main-color);
 }
 
+#nav-icons button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
 .nav-panel {
   position: absolute;
   top: 100%;
@@ -245,6 +250,57 @@
   pointer-events: auto;
 }
 
+#login-dialog {
+  margin: auto;
+  width: min(440px, 90vw);
+  padding: 32px;
+  border: none;
+  border-radius: 8px;
+  background: var(--light-color);
+}
+
+#login-dialog::backdrop {
+  background: rgb(36 28 21 / 0.6);
+}
+
+#login-dialog h2 {
+  font-family: "Bebas Neue";
+  margin-bottom: 16px;
+}
+
+#login-dialog form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#login-dialog input {
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid var(--dark-color);
+  border-radius: 4px;
+}
+
+#login-dialog button[type="submit"] {
+  margin-top: 12px;
+  padding: 10px;
+  font-size: 16px;
+  background: var(--main-color);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#login-dialog .close-button {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
 a {
   text-decoration: none;
 }
@@ -266,6 +322,9 @@ body {
   flex-direction: column;
   min-height: 100vh;
   margin: 0;
+}
+body:has(#login-dialog[open]) {
+  overflow: hidden;
 }
 
 main {
