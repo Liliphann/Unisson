@@ -127,9 +127,18 @@
 #nav-icons i {
   font-size: 18px;
   color: var(--nav-text);
-  transition: color var(--nav-fast) ease;
 }
-#nav-icons a:is(:hover, :focus-visible) i {
+@media (hover: hover) {
+  #nav-icons :is(a, button):hover i {
+    color: var(--main-color);
+    transform: scale(1.4);
+    transition:
+      transform 1.25s cubic-bezier(0.22, 1, 0.36, 1),
+      color 1.25s ease;
+  }
+}
+
+#nav-icons :is(a, button):focus-visible i {
   color: var(--main-color);
 }
 
@@ -249,56 +258,153 @@
   visibility: visible;
   pointer-events: auto;
 }
-
-#login-dialog {
-  margin: auto;
-  width: min(440px, 90vw);
-  padding: 32px;
+#login-view {
   border: none;
-  border-radius: 8px;
-  background: var(--light-color);
+}
+/* Panneau compte : ancré sous l'icône compte, comme un menu déroulant */
+#login-dialog {
+  --login-top: 141px;
+  position: fixed;
+  inset: var(--login-top) 40px auto auto;
+  margin: 0;
+  width: 380px;
+  max-height: calc(100vh - var(--login-top) - 16px);
+  overflow-y: auto;
+  padding: 28px 28px 24px;
+  border: none;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 40px rgb(36 28 21 / 0.18);
 }
 
+/* Pas de fond assombri, mais un clic à côté ferme toujours le panneau */
 #login-dialog::backdrop {
-  background: rgb(36 28 21 / 0.6);
+  background: transparent;
 }
 
 #login-dialog h2 {
   font-family: "Bebas Neue";
-  margin-bottom: 16px;
+  font-size: 30px;
+  letter-spacing: 0.02em;
+  color: var(--dark-color);
+  margin-bottom: 20px;
 }
 
 #login-dialog form {
   display: flex;
   flex-direction: column;
-  gap: 8px;
+}
+
+#login-dialog label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
 }
 
 #login-dialog input {
   width: 100%;
-  padding: 8px;
-  font-size: 16px;
+  margin-bottom: 14px;
+  padding: 12px;
+  font-size: 15px;
   border: 1px solid var(--dark-color);
-  border-radius: 4px;
+  border-radius: 0;
 }
 
-#login-dialog button[type="submit"] {
-  margin-top: 12px;
-  padding: 10px;
+#login-dialog .btn-primary {
+  margin-top: 6px;
+  padding: 16px;
   font-size: 16px;
-  background: var(--main-color);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--light-color);
+  background: var(--dark-color);
   border: none;
-  border-radius: 4px;
+  cursor: pointer;
+  transition:
+    background var(--nav-fast, 0.2s) ease,
+    color var(--nav-fast, 0.2s) ease;
+}
+#login-dialog .btn-primary:is(:hover, :focus-visible) {
+  background: var(--main-color);
+  color: var(--dark-color);
+}
+
+/* Rangée Google / TikTok / Instagram : boutons contour inclinés */
+#login-dialog .social-login {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 14px;
+  padding: 0 4px;
+}
+
+#login-dialog .btn-social {
+  height: 44px;
+  background: #fff;
+  border: 2px solid var(--dark-color);
+  transform: skewX(-12deg);
+  cursor: pointer;
+  transition: background var(--nav-fast, 0.2s) ease;
+}
+#login-dialog .btn-social i {
+  display: inline-block;
+  font-size: 18px;
+  transform: skewX(12deg);
+  transition: color var(--nav-fast, 0.2s) ease;
+}
+#login-dialog .btn-social:is(:hover, :focus-visible) {
+  background: var(--dark-color);
+}
+#login-dialog .btn-social:is(:hover, :focus-visible) i {
+  color: var(--main-color);
+}
+
+#login-dialog .switch-view {
+  margin-top: 20px;
+  font-size: 14px;
+  text-align: center;
+}
+
+#login-dialog .switch-view button {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--dark-color);
+  background: none;
+  border: none;
+  text-decoration: underline;
+  text-decoration-color: var(--main-color);
+  text-underline-offset: 4px;
   cursor: pointer;
 }
 
 #login-dialog .close-button {
   position: absolute;
-  top: 12px;
-  right: 12px;
+  top: 18px;
+  right: 18px;
+  width: 32px;
+  height: 32px;
   background: none;
   border: none;
   cursor: pointer;
+}
+#login-dialog .close-button i {
+  font-size: 18px;
+}
+
+#login-dialog :is(button, input):focus-visible {
+  outline: 2px solid var(--main-color);
+  outline-offset: 2px;
+}
+
+/* Petit écran : panneau pleine largeur sous le header */
+@media (max-width: 600px) {
+  #login-dialog {
+    inset: var(--login-top) 12px auto 12px;
+    width: auto;
+  }
 }
 
 a {
