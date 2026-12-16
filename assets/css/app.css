@@ -35,6 +35,9 @@
   --nav-link-pad: 16px;
   --nav-list-width: 400px;
   --nav-panel-width: 1424px;
+  position: sticky;
+  top: -48px;
+  z-index: 100;
 }
 
 #nav-announce {
