@@ -22,7 +22,7 @@ document.addEventListener("click", (e) => {
   if (e.target.closest("#close-login-modal")) {
     dialog.close();
   }
-   (e.target.closest("#show-register")) {
+  if (e.target.closest("#show-register")) {
     afficherVue("register");
   }
 });
