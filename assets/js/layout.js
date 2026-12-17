@@ -95,3 +95,18 @@ document.addEventListener("input", (e) => {
     e.target.setCustomValidity("");
   }
 });
+
+function majCookies(accepte) {
+  document
+    .querySelectorAll("#cookie-dialog .cookies-infos i")
+    .forEach((icone) => {
+      icone.classList.toggle("fa-check", accepte);
+      icone.classList.toggle("fa-xmark", !accepte);
+    });
+}
+
+document.addEventListener("change", (e) => {
+  if (e.target.id !== "cookie-switch") return;
+  majCookies(e.target.checked);
+  localStorage.setItem("cookies", e.target.checked);
+});
