@@ -16,6 +16,9 @@ document.addEventListener("click", (e) => {
   const dialog = document.getElementById("login-dialog");
   if (!dialog) return;
 
+  const dialogCookie = document.getElementById("cookie-dialog");
+  if (!dialogCookie) return;
+
   if (e.target.closest("#open-login-dialog")) {
     afficherVue("login");
     dialog.showModal();
@@ -29,11 +32,17 @@ document.addEventListener("click", (e) => {
   if (e.target.closest("#show-login")) {
     afficherVue("login");
   }
-  if (e.target.closest("#cookies-open-dialog")) {
-    dialog.showModal();
-  }
   if (e.target === dialog) {
     dialog.close();
+  }
+  if (e.target.closest("#cookies-open-dialog")) {
+    dialogCookie.showModal();
+  }
+  if (e.target.closest("#close-cookie-dialog")) {
+    dialogCookie?.close();
+  }
+  if (e.target === dialogCookie) {
+    dialogCookie.close();
   }
 });
 
