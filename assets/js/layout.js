@@ -94,6 +94,9 @@ document.addEventListener("input", (e) => {
   if (e.target.id === "register-password-confirm") {
     e.target.setCustomValidity("");
   }
+  if (e.target.id === "search-form") {
+    e.preventDefault();
+  }
 });
 
 function majCookies(accepte) {

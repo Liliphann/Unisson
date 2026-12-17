@@ -195,6 +195,11 @@
   border-bottom-color: var(--main-color);
 }
 
+#search-form input::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  display: none;
+}
+
 @media (max-width: 800px) {
   #search-form.open {
     width: 140px;
