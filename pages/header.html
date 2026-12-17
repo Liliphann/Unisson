@@ -101,9 +101,26 @@
     </ul>
 
     <div id="nav-icons">
-      <a href="main.html" aria-label="Rechercher"
-        ><i class="fa-solid fa-magnifying-glass"></i
-      ></a>
+      <div id="search">
+        <form id="search-form" role="search" action="#">
+          <input
+            type="search"
+            id="search-input"
+            name="q"
+            placeholder="Rechercher"
+            aria-label="Rechercher"
+            autocomplete="off"
+          />
+        </form>
+        <button
+          id="open-search"
+          aria-label="Rechercher"
+          aria-expanded="false"
+          aria-controls="search-form"
+        >
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
       <button id="open-login-dialog" aria-label="Compte">
         <i class="fa-solid fa-user"></i>
       </button>

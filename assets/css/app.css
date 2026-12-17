@@ -150,6 +150,57 @@
   border: none;
   cursor: pointer;
 }
+
+#search {
+  display: flex;
+  align-items: center;
+}
+
+#search-form {
+  width: 0;
+  overflow: hidden;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    width 0.3s ease,
+    opacity 0.3s ease,
+    visibility 0s linear 0.3s;
+}
+
+#search-form.open {
+  width: 220px;
+  opacity: 1;
+  visibility: visible;
+  transition-delay: 0s;
+}
+
+#search-form input {
+  width: 100%;
+  padding: 4px 0;
+  margin-right: 12px;
+  font-size: 0.9rem;
+  color: var(--nav-text);
+  background: none;
+  border: none;
+  border-bottom: 1px solid var(--nav-text);
+  outline: none;
+}
+
+#search-form input::placeholder {
+  color: var(--nav-text);
+  opacity: 0.6;
+}
+
+#search-form input:focus {
+  border-bottom-color: var(--main-color);
+}
+
+@media (max-width: 800px) {
+  #search-form.open {
+    width: 140px;
+  }
+}
+
 .nav-panel {
   position: absolute;
   top: 100%;

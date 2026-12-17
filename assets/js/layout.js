@@ -110,3 +110,31 @@ document.addEventListener("change", (e) => {
   majCookies(e.target.checked);
   localStorage.setItem("cookies", e.target.checked);
 });
+
+function fermerRecherche() {
+  const formulaire = document.getElementById("search-form");
+  const bouton = document.getElementById("open-search");
+  if (!formulaire || !formulaire.classList.contains("open")) return;
+  formulaire.classList.remove("open");
+  bouton.setAttribute("aria-expanded", "false");
+}
+
+document.addEventListener("click", (e) => {
+  const formulaire = document.getElementById("search-form");
+  if (!formulaire) return;
+
+  const bouton = e.target.closest("#open-search");
+  if (bouton) {
+    const ouvert = formulaire.classList.toggle("open");
+    bouton.setAttribute("aria-expanded", ouvert);
+    if (ouvert) document.getElementById("search-input").focus();
+    return;
+  }
+
+  // clic en dehors de la barre : on la ferme
+  if (!e.target.closest("#search-form")) fermerRecherche();
+});
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") fermerRecherche();
+});
