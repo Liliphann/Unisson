@@ -1,1 +1,38 @@
+.add-to-cart {
+  display: block;
+  width: 300px;
+  height: 375px;
+}
 
+.image-hover {
+  position: relative;
+  display: inline-block;
+  width: 300px;
+}
+
+.image-hover img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity 0.3s ease;
+}
+
+.image-hover .img-hover {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+}
+
+.image-hover:hover .img-hover,
+.image-hover:focus-within .img-hover {
+  opacity: 1;
+}
+
+.add-to-cart-button {
+  background: #fff;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--dark-color);
+  border-radius: 999px;
+  bottom: 10px;
+}
