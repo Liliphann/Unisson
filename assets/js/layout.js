@@ -7,6 +7,7 @@ load("#site-header", "header.html");
 load("#site-footer", "footer.html");
 load("#login-modal", "login.html");
 load("#cookie-modal", "cookie.html");
+load("#cart-modal", "cart-modal.html");
 
 function afficherVue(vue) {
   document.getElementById("login-view").hidden = vue !== "login";
@@ -43,6 +44,32 @@ document.addEventListener("click", (e) => {
   }
   if (e.target === dialogCookie) {
     dialogCookie.close();
+  }
+});
+
+document.addEventListener("click", (e) => {
+  const dialogCart = document.getElementById("cart-dialog");
+  if (!dialogCart) return;
+
+  if (e.target.closest("#open-cart-dialog")) {
+    dialogCart.showModal();
+  }
+  if (
+    e.target.closest("#close-cart-dialog") ||
+    e.target.closest("#cart-continue")
+  ) {
+    dialogCart.close();
+  }
+  if (e.target.closest("#cart-open-login")) {
+    dialogCart.close();
+    const dialogLogin = document.getElementById("login-dialog");
+    if (dialogLogin) {
+      afficherVue("login");
+      dialogLogin.showModal();
+    }
+  }
+  if (e.target === dialogCart) {
+    dialogCart.close();
   }
 });
 

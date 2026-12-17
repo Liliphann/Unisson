@@ -285,7 +285,7 @@
   background: transparent;
 }
 
-#login-dialog h2 {
+:is(#login-dialog, #cart-dialog) h2 {
   font-family: "Bebas Neue";
   font-size: 30px;
   letter-spacing: 0.02em;
@@ -315,7 +315,7 @@
   border-radius: 0;
 }
 
-#login-dialog .btn-primary {
+:is(#login-dialog, #cart-dialog) .btn-primary {
   margin-top: 6px;
   padding: 16px;
   font-size: 16px;
@@ -330,7 +330,7 @@
     background var(--nav-fast, 0.2s) ease,
     color var(--nav-fast, 0.2s) ease;
 }
-#login-dialog .btn-primary:is(:hover, :focus-visible) {
+:is(#login-dialog, #cart-dialog) .btn-primary:is(:hover, :focus-visible) {
   background: var(--main-color);
   color: var(--dark-color);
 }
@@ -371,7 +371,7 @@
   text-align: center;
 }
 
-#login-dialog .switch-view button {
+:is(#login-dialog, #cart-dialog) .switch-view button {
   font-size: 14px;
   font-weight: 700;
   color: var(--dark-color);
@@ -383,7 +383,7 @@
   cursor: pointer;
 }
 
-#login-dialog .close-button {
+:is(#login-dialog, #cart-dialog) .close-button {
   position: absolute;
   top: 18px;
   right: 18px;
@@ -393,11 +393,11 @@
   border: none;
   cursor: pointer;
 }
-#login-dialog .close-button i {
+:is(#login-dialog, #cart-dialog) .close-button i {
   font-size: 18px;
 }
 
-#login-dialog :is(button, input):focus-visible {
+:is(#login-dialog, #cart-dialog) :is(button, input):focus-visible {
   outline: 2px solid var(--main-color);
   outline-offset: 2px;
 }
@@ -407,6 +407,78 @@
   #login-dialog {
     inset: var(--login-top) 12px auto 12px;
     width: auto;
+  }
+}
+
+/* Panier : panneau latéral collé au bord droit, fond assombri */
+#cart-dialog {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  width: 480px;
+  max-width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  max-height: none;
+  padding: 0;
+  border: none;
+  background: #fff;
+  overflow-y: auto;
+}
+#cart-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  animation: cart-slide-in var(--nav-slow, 0.3s) ease;
+}
+@keyframes cart-slide-in {
+  from {
+    transform: translateX(100%);
+  }
+}
+
+#cart-dialog::backdrop {
+  background: rgb(36 28 21 / 0.6);
+}
+
+/* La vue remplit tout le panneau : un clic dedans ne ferme jamais la modale */
+#cart-empty-view {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 64px 40px;
+  text-align: center;
+}
+
+/* Titre, lien, bouton, croix et focus partagent les règles du login (blocs ci-dessus) */
+#cart-dialog h2 {
+  margin-bottom: 12px;
+}
+
+#cart-dialog .switch-view {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+#cart-dialog .switch-view button {
+  font-size: 15px;
+}
+
+#cart-dialog .btn-primary {
+  margin-top: 28px;
+  padding: 16px 32px;
+}
+
+@media (max-width: 600px) {
+  #cart-dialog {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #cart-dialog[open] {
+    animation: none;
   }
 }
 
@@ -432,7 +504,7 @@ body {
   min-height: 100vh;
   margin: 0;
 }
-body:has(#login-dialog[open]) {
+body:has(:is(#login-dialog, #cart-dialog)[open]) {
   overflow: hidden;
 }
 
