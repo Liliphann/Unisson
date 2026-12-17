@@ -500,7 +500,7 @@ footer i {
   align-items: end;
 }
 
-#cookies-settings-icon {
+#cookies-open-dialog {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -512,12 +512,12 @@ footer i {
   height: 50px;
 }
 
-#cookies-settings-icon:hover {
+#cookies-open-dialog:hover {
   transform: scale(1.1);
   transition: transform 0.4s;
 }
 
-#cookies-settings-icon i {
+#cookies-open-dialog i {
   color: var(--main-color);
 }
 

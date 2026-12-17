@@ -6,6 +6,7 @@ async function load(selector, url) {
 load("#site-header", "header.html");
 load("#site-footer", "footer.html");
 load("#login-modal", "login.html");
+load("#cookie-modal", "cookie.html");
 
 function afficherVue(vue) {
   document.getElementById("login-view").hidden = vue !== "login";
@@ -27,6 +28,9 @@ document.addEventListener("click", (e) => {
   }
   if (e.target.closest("#show-login")) {
     afficherVue("login");
+  }
+  if (e.target.closest("#cookies-open-dialog")) {
+    dialog.showModal();
   }
   if (e.target === dialog) {
     dialog.close();
