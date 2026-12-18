@@ -730,7 +730,7 @@ footer i {
 
 #cookie-dialog {
   width: 300px;
-  inset: 590px 0 0 10px;
+  inset: 300px 0 0 10px;
   padding: 10px;
   border-radius: 10px;
 }
