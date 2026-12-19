@@ -55,14 +55,13 @@ main {
   gap: 10px;
   flex-wrap: wrap;
   justify-content: center;
-  width: 100%;
   margin: 20px;
 }
 
 .image-hover {
   position: relative;
   display: inline-block;
-  width: 300px;
+  width: 100%;
 }
 
 .image-hover img {
@@ -81,6 +80,10 @@ main {
 .image-hover:hover .img-hover,
 .image-hover:focus-within .img-hover {
   opacity: 1;
+}
+
+.article {
+  width: 300px;
 }
 
 .add-to-cart-button {
@@ -109,7 +112,28 @@ main {
   text-align: center;
 }
 
-.price p {
-  font-size: 0.5rem;
+.price {
+  font-size: 0.75rem;
   text-align: center;
+}
+
+@media (max-width: 700px) {
+  #new-articles {
+    flex-direction: column;
+  }
+
+  .add-new-to-cart-button {
+    bottom: 16px;
+    left: 16px;
+    min-height: 44px;
+  }
+
+  .article {
+    width: calc(50% - 5px);
+  }
+
+  .add-to-cart-button {
+    width: 44px;
+    height: 44px;
+  }
 }

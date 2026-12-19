@@ -3,7 +3,7 @@ main {
   max-width: 1000px;
 }
 
-main h2 {
+main :is(h1, h2) {
   margin-bottom: 1rem;
 }
 
@@ -42,12 +42,25 @@ main a {
   text-decoration: underline;
 }
 
-section {
+main section {
   margin-bottom: 1rem;
   padding: 1rem;
   border-bottom: 1px solid var(--dark-color);
 }
 
-section:last-child {
+main section:last-child {
   border: none;
+}
+
+/* Téléphone : marges serrées, l'e-mail peut passer à la ligne */
+@media (max-width: 600px) {
+  main {
+    padding: 1rem;
+  }
+  main section {
+    padding: 0.5rem;
+  }
+  main :is(p, li) {
+    overflow-wrap: anywhere;
+  }
 }

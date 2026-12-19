@@ -77,6 +77,9 @@ document.addEventListener("submit", (e) => {
   if (e.target.id === "login-form") {
     e.preventDefault();
   }
+  if (e.target.id === "search-form") {
+    e.preventDefault();
+  }
   if (e.target.id === "register-form") {
     e.preventDefault();
 
@@ -93,9 +96,6 @@ document.addEventListener("submit", (e) => {
 document.addEventListener("input", (e) => {
   if (e.target.id === "register-password-confirm") {
     e.target.setCustomValidity("");
-  }
-  if (e.target.id === "search-form") {
-    e.preventDefault();
   }
 });
 
@@ -138,6 +138,32 @@ document.addEventListener("click", (e) => {
   if (!e.target.closest("#search-form")) fermerRecherche();
 });
 
+function fermerMenu() {
+  const nav = document.getElementById("nav");
+  const bouton = document.getElementById("open-nav");
+  if (!nav || !nav.classList.contains("menu-open")) return;
+  nav.classList.remove("menu-open");
+  bouton.setAttribute("aria-expanded", "false");
+}
+
+document.addEventListener("click", (e) => {
+  const nav = document.getElementById("nav");
+  if (!nav) return;
+
+  const bouton = e.target.closest("#open-nav");
+  if (bouton) {
+    const ouvert = nav.classList.toggle("menu-open");
+    bouton.setAttribute("aria-expanded", ouvert);
+    return;
+  }
+
+  // clic en dehors des liens : on referme le menu
+  if (!e.target.closest("#nav-links")) fermerMenu();
+});
+
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") fermerRecherche();
+  if (e.key === "Escape") {
+    fermerRecherche();
+    fermerMenu();
+  }
 });

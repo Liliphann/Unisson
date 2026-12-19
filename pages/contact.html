@@ -12,8 +12,8 @@
     <title>Contactez-nous</title>
     <link
       rel="icon"
-      type="image/svg+xml"
-      href="../assets/img/logo/unisson-dore.svg"
+      type="image/png"
+      href="../assets/img/logo/unisson-dore.png"
     />
   </head>
   <body>
@@ -23,13 +23,13 @@
     <div id="cart-modal" data-src="cart-modal.html"></div>
     <main>
       <div id="infos">
-        <h2>Contactez-nous</h2>
+        <h1>Contactez-nous</h1>
         <p>Une question ?</p>
         <p>Vous pouvez aussi utiliser le formulaire de contact ci-dessous.</p>
         <h2>Important :</h2>
         <ul>
           <li>
-            Pour une question sur votre commande, indiquez >votre numéro de
+            Pour une question sur votre commande, indiquez votre numéro de
             commande, l'adresse e-mail utilisée lors de l'achat et une courte
             description de votre demande. Pour une question de livraison,
             précisez le pays de destination. Si le colis est bloqué ou indiqué
@@ -46,16 +46,34 @@
       <form action="" id="contact-form">
         <div id="name">
           <div class="field">
-            <input type="text" id="firstname" placeholder=" " required />
+            <input
+              type="text"
+              id="firstname"
+              placeholder=" "
+              autocomplete="given-name"
+              required
+            />
             <label for="firstname">Prénom</label>
           </div>
           <div class="field">
-            <input type="text" id="lastname" placeholder=" " required />
+            <input
+              type="text"
+              id="lastname"
+              placeholder=" "
+              autocomplete="family-name"
+              required
+            />
             <label for="lastname">Nom</label>
           </div>
         </div>
         <div class="field">
-          <input type="tel" id="phone" placeholder=" " required />
+          <input
+            type="tel"
+            id="phone"
+            placeholder=" "
+            autocomplete="tel"
+            required
+          />
           <label for="phone">Numéro de téléphone</label>
         </div>
         <div class="field">

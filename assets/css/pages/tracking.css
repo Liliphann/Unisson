@@ -10,36 +10,58 @@
   margin-bottom: 10px;
 }
 
-section {
+main section {
   border: none;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 10px;
 }
-section h3 {
+main section h3 {
   margin-bottom: 0;
 }
 
-section div {
+main section div {
   border: 0.05rem dashed var(--dark-color);
   width: 1px;
   height: 40px;
 }
 
-label {
+main label {
   color: var(--dark-color);
   font-size: 0.875rem;
   width: 72%;
 }
 
-input {
+main input {
+  max-width: 100%;
   border: 1px solid var(--dark-color);
   border-radius: 0;
 }
 
-button {
+main button {
   background: var(--main-color);
   border: none;
   padding: 4px;
+}
+
+/* Les deux formulaires s'empilent, le séparateur « Ou » devient vertical */
+@media (max-width: 800px) {
+  #form {
+    flex-direction: column;
+    align-items: center;
+  }
+  #form form {
+    width: 100%;
+  }
+  main label {
+    width: 100%;
+  }
+  main input {
+    width: 100%;
+  }
+  main button {
+    min-height: 44px;
+    padding: 4px 16px;
+  }
 }
