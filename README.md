@@ -1,6 +1,8 @@
 # Unisson
 
-Site de vente de vêtement pour la marque Unisson
+## Attention, le site doit obligatoirement être host (sur serveur ou localhost) pour afficher correctement la navbar dues à ses fonctionnalitées.
+
+### Site de vente de vêtement pour la marque Unisson
 
 Pages :
 main (Page Principal) -> Page d'acceuil et boutique en ligne
